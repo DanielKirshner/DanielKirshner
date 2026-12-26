@@ -25,6 +25,5 @@
 
 <div align="center">
 
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/danielkirshner)
-
+<a href="https://buymeacoffee.com/danielkirshner"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="45"></a>
 </div>
