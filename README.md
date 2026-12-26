@@ -20,7 +20,7 @@
 
 </div>
 
-* If you have any idea you would like to make a reality, feel free to reach out to me on Linkedin.
+* If you have any idea you would like to make a reality, feel free to reach out to me on [LinkedIn](https://www.linkedin.com/in/daniel-kirshner).
 * I'm always excited to collaborate on innovative projects and bring new ideas to life!
 
 <div align="center">
